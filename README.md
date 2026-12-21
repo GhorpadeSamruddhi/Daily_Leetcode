@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/GhorpadeSamruddhi/Daily_Leetcode/tree/master/0088-merge-sorted-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GhorpadeSamruddhi/Daily_Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/GhorpadeSamruddhi/Daily_Leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/GhorpadeSamruddhi/Daily_Leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -51,9 +52,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/GhorpadeSamruddhi/Daily_Leetcode/tree/master/0088-merge-sorted-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GhorpadeSamruddhi/Daily_Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/GhorpadeSamruddhi/Daily_Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Sorting
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/GhorpadeSamruddhi/Daily_Leetcode/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
